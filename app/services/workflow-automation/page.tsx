@@ -1,4 +1,5 @@
 import Link from "next/link";
+import TpiShowcase from "../../components/TpiShowcase";
 
 
 export const metadata = {
@@ -262,6 +263,8 @@ export default function WorkflowAutomationPage() {
           </div>
         </div>
       </section>
+
+      <TpiShowcase intro="A ready example of sales automation: the cashier picks products once, and the names, quantities and prices go to the receipt and to the owner’s sales history without retyping." />
 
       <section className="border-t border-white/8 py-16 lg:py-20">
         <div className="mx-auto max-w-[1180px] px-5 lg:px-8">

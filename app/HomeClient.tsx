@@ -4,6 +4,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowUpRight, ChevronRight } from "lucide-react";
 import WebbitisAIChat from "./components/WebbitisAIChat";
+import TpiShowcase from "./components/TpiShowcase";
 const slides = [
   {
     title1: "Built to be noticed.",
@@ -879,6 +880,8 @@ setIsSubmitting(false);
     ))}
   </div>
 </SectionShell>
+
+<TpiShowcase intro="Affordable sales management software for small and medium businesses in Armenia. Pick the product, take the payment, and TPI passes the itemized sale to the cash register." />
 
 <SectionShell
   id="about"

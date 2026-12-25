@@ -1,4 +1,5 @@
 import Link from "next/link";
+import TpiShowcase from "../components/TpiShowcase";
 
 
 export const metadata = {
@@ -219,6 +220,8 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      <TpiShowcase intro="Sales management software built for shops, cafes, salons and service businesses. It runs on an Android phone, a tablet or a Windows computer the business already owns." />
 
       <section className="pb-14 lg:pb-16">
         <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
